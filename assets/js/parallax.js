@@ -13,7 +13,7 @@
       if (!trigger.parentElement.contains(e.target)) close();
     });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
-    menu.addEventListener('click', (e) => { if (e.target.tagName === 'A') close(); });
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
   }
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -20,7 +20,10 @@ npx vercel@latest --prod --yes
 
 ```
 index.html              — the page
+privacy/index.html      — the app's privacy policy, at /privacy
+support/index.html      — the app's support page, at /support
 assets/css/style.css    — design system + layout
+assets/css/legal.css    — the two plain pages above
 assets/js/parallax.js   — hero parallax + reveal-on-scroll + mailing form toast
 assets/images/          — artwork and game assets
 vercel.json             — tells Vercel to serve the root directory as static

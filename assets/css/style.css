@@ -1362,6 +1362,11 @@ h2 {
     0 0 10px rgba(233, 182, 99, 0.3),
     0 1px 2px rgba(7, 12, 31, 0.85);
 }
+/* Inline padding enlarges the tap area without making the footer taller */
+.site-footer__fine a {
+  margin-left: 4px;
+  padding: 14px 6px;
+}
 @media (max-width: 720px) {
   .site-footer__socials { gap: 18px; }
   .site-footer__hero-cta {
